@@ -19,25 +19,25 @@ vendor/
 # === Build Outputs ===
 dist/
 dist-ssr/
-Backend_Laravel/public/build/
-Backend_Laravel/public/hot
-Backend_Laravel/public/storage
+Backend/public/build/
+Backend/public/hot
+Backend/public/storage
 
 # === Private Uploads, Logs, Caches & Testing Storage ===
-Backend_Laravel/storage/app/private/*
-!Backend_Laravel/storage/app/private/.gitignore
-Backend_Laravel/storage/app/public/*
-!Backend_Laravel/storage/app/public/.gitignore
-Backend_Laravel/storage/logs/*
-!Backend_Laravel/storage/logs/.gitignore
-Backend_Laravel/storage/framework/cache/data/*
-Backend_Laravel/storage/framework/sessions/*
-Backend_Laravel/storage/framework/views/*
-Backend_Laravel/storage/framework/testing/*
-!Backend_Laravel/storage/framework/testing/.gitignore
-Backend_Laravel/storage/*.key
-Backend_Laravel/storage/pail/
-Backend_Laravel/bootstrap/cache/*.php
+Backend/storage/app/private/*
+!Backend/storage/app/private/.gitignore
+Backend/storage/app/public/*
+!Backend/storage/app/public/.gitignore
+Backend/storage/logs/*
+!Backend/storage/logs/.gitignore
+Backend/storage/framework/cache/data/*
+Backend/storage/framework/sessions/*
+Backend/storage/framework/views/*
+Backend/storage/framework/testing/*
+!Backend/storage/framework/testing/.gitignore
+Backend/storage/*.key
+Backend/storage/pail/
+Backend/bootstrap/cache/*.php
 
 # === Databases & Dumps ===
 *.sqlite
