@@ -1,0 +1,447 @@
+.task-details-page {
+    min-height: calc(100vh - 140px);
+    padding: 30px 20px 56px;
+    background: var(--tf-bg, #f8f8fd);
+}
+
+.task-details-container {
+    width: min(900px, 100%);
+    margin: 0 auto;
+}
+
+.task-details-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 18px;
+    padding: 8px 12px;
+    border: 1px solid var(--tf-border, #eeedf8);
+    border-radius: 9px;
+    background: var(--tf-surface, #ffffff);
+    color: var(--tf-accent, #655bd4);
+    box-shadow: var(--tf-shadow-subtle, 0 3px 12px rgba(52, 45, 120, 0.035));
+    font: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.task-details-back:hover {
+    border-color: var(--tf-border-strong, #dddaf6);
+    background: var(--tf-accent-soft, #f0eeff);
+}
+
+.task-details-back span {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.task-details-card {
+    padding: 28px 30px;
+    border: 1px solid var(--tf-border, #eeedf8);
+    border-radius: var(--tf-radius-panel, 16px);
+    background: var(--tf-surface, #ffffff);
+    box-shadow: var(--tf-shadow-card, 0 4px 16px rgba(54, 48, 120, 0.035));
+}
+
+.task-details-heading,
+.subtasks-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+.task-details-eyebrow {
+    margin: 0 0 8px;
+    color: var(--primary, #515bd4);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.task-details-heading h1 {
+    margin: 0;
+    color: var(--text, #20263a);
+    font-size: clamp(24px, 4vw, 32px);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.task-details-description {
+    margin: 10px 0 0;
+    color: var(--tf-muted, #6b7280);
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.task-details-status {
+    flex-shrink: 0;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.task-details-status.is-completed {
+    background: var(--tf-success-bg);
+    color: var(--tf-success-text);
+    border: 1px solid var(--tf-success-border);
+}
+
+.task-details-status.is-pending {
+    background: var(--tf-warning-bg);
+    color: var(--tf-warning-text);
+    border: 1px solid var(--tf-warning-border);
+}
+
+.task-details-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    margin-top: 22px;
+    padding: 14px 0;
+    border-top: 1px solid var(--tf-border);
+    border-bottom: 1px solid var(--tf-border);
+    color: var(--tf-muted);
+    font-size: 13px;
+}
+
+.task-details-meta strong {
+    color: var(--tf-heading);
+}
+
+.task-time-tracking {
+    margin-top: 20px;
+    padding: 16px 18px;
+    border-radius: 12px;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.task-time-tracking-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.task-time-tracking-header h3 {
+    margin: 2px 0 0;
+    font-size: 17px;
+    color: var(--tf-heading);
+}
+
+.task-focus-start-btn {
+    padding: 9px 15px;
+    border-radius: 10px;
+    border: 1px solid var(--tf-btn-primary-bg);
+    background: var(--tf-btn-primary-bg);
+    color: var(--tf-btn-primary-text);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.task-focus-start-btn:hover {
+    background: var(--tf-btn-primary-hover);
+}
+
+.task-time-stats-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.task-time-stat {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.task-time-stat span {
+    font-size: 12px;
+    color: var(--tf-muted);
+    font-weight: 600;
+}
+
+.task-time-stat strong {
+    font-size: 16px;
+    color: var(--tf-value);
+}
+
+@media (max-width: 600px) {
+    .task-time-stats-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.subtasks-section {
+    margin-top: 28px;
+}
+
+.subtasks-heading {
+    align-items: center;
+}
+
+.subtasks-heading h2 {
+    margin: 0;
+    color: var(--text, #20263a);
+    font-size: 23px;
+}
+
+.subtasks-count {
+    color: var(--muted, #6b7280);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.subtasks-progress-track {
+    height: 9px;
+    margin-top: 18px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--tf-surface-soft);
+}
+
+.subtasks-progress-fill {
+    height: 100%;
+    border-radius: inherit;
+    background: #16a34a;
+    transition: width 180ms ease;
+}
+
+.subtasks-progress-label {
+    margin: 7px 0 18px;
+    color: var(--muted, #6b7280);
+    font-size: 12px;
+    text-align: right;
+}
+
+.task-details-alert {
+    margin: 12px 0;
+    padding: 11px 13px;
+    border-radius: 8px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.task-details-error {
+    border: 1px solid var(--tf-danger-border);
+    background: var(--tf-danger-bg);
+    color: var(--tf-danger-text);
+}
+
+.task-details-success {
+    border: 1px solid var(--tf-success-border);
+    background: var(--tf-success-bg);
+    color: var(--tf-success-text);
+}
+
+.subtask-add-form {
+    display: flex;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.subtask-add-form input,
+.subtask-edit-form input {
+    min-width: 0;
+    flex: 1;
+    padding: 11px 12px;
+    border: 1px solid var(--tf-control-border);
+    border-radius: 9px;
+    background: var(--tf-control-bg);
+    color: var(--tf-control-text);
+    font: inherit;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.subtask-add-form input:focus,
+.subtask-edit-form input:focus {
+    border-color: var(--tf-primary);
+    box-shadow: var(--tf-focus-ring);
+}
+
+.subtask-add-form button,
+.subtask-edit-form button {
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--tf-btn-primary-bg);
+    color: var(--tf-btn-primary-text);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.subtask-add-form button:hover,
+.subtask-edit-form button:hover {
+    background: var(--tf-btn-primary-hover);
+}
+
+.subtask-add-form button:disabled,
+.subtask-edit-form button:disabled,
+.subtask-actions button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.subtasks-empty-state {
+    padding: 34px 16px;
+    border: 1px dashed var(--tf-border-strong);
+    border-radius: 10px;
+    color: var(--tf-muted);
+    text-align: center;
+}
+
+.subtasks-empty-state h3 {
+    margin: 0 0 6px;
+    color: var(--tf-heading);
+    font-size: 16px;
+}
+
+.subtasks-empty-state p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.subtask-list {
+    display: grid;
+    gap: 9px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.subtask-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    min-height: 54px;
+    padding: 12px 15px;
+    border: 1px solid var(--tf-border, #eeedf8);
+    border-radius: var(--tf-radius-item, 12px);
+    background: var(--tf-surface, #ffffff);
+    box-shadow: var(--tf-shadow-subtle, 0 3px 12px rgba(52, 45, 120, 0.035));
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.subtask-item:hover {
+    border-color: var(--tf-border-strong, #dddaf6);
+    box-shadow: var(--tf-shadow-card-hover, 0 9px 25px rgba(71, 61, 160, 0.08));
+}
+
+.subtask-is-completed {
+    background: var(--tf-success-bg);
+    border-color: var(--tf-success-border);
+}
+
+.subtask-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    color: var(--tf-heading);
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.subtask-checkbox-label input {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    accent-color: #16a34a;
+}
+
+.subtask-is-completed .subtask-checkbox-label span {
+    color: var(--tf-muted);
+    text-decoration: line-through;
+}
+
+.subtask-actions {
+    display: flex;
+    flex-shrink: 0;
+    gap: 8px;
+}
+
+.subtask-actions button,
+.subtask-secondary-button {
+    padding: 6px 9px;
+    border: 1px solid var(--tf-border);
+    border-radius: 7px;
+    background: var(--tf-surface-raised);
+    color: var(--tf-text);
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.subtask-actions button:hover,
+.subtask-secondary-button:hover {
+    background: var(--tf-surface-soft);
+}
+
+.subtask-actions .subtask-delete-button {
+    border-color: var(--tf-danger-border);
+    background: var(--tf-danger-bg);
+    color: var(--tf-danger-text);
+}
+
+.subtask-edit-form {
+    display: flex;
+    width: 100%;
+    gap: 8px;
+}
+
+@media (max-width: 600px) {
+    .task-details-page {
+        padding: 20px 12px 36px;
+    }
+
+    .task-details-card {
+        padding: 20px 15px;
+    }
+
+    .task-details-heading {
+        flex-direction: column;
+    }
+
+    .subtask-add-form {
+        flex-direction: column;
+    }
+
+    .subtask-add-form button {
+        width: 100%;
+    }
+
+    .subtask-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .subtask-actions {
+        align-self: flex-end;
+    }
+
+    .subtask-edit-form {
+        flex-wrap: wrap;
+    }
+
+    .subtask-edit-form input {
+        flex-basis: 100%;
+    }
+}

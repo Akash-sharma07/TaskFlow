@@ -1,0 +1,224 @@
+.focus-weekly-section {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.focus-weekly-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.focus-weekly-header h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--tf-heading);
+}
+
+.focus-weekly-subtitle {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--tf-muted);
+}
+
+.focus-weekly-range-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--tf-accent-soft);
+    border: 1px solid var(--tf-border);
+    color: var(--tf-primary);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.focus-weekly-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.focus-weekly-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 18px;
+}
+
+.focus-weekly-card {
+    padding: 20px;
+    border-radius: var(--tf-radius-card);
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    box-shadow: var(--tf-shadow-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+}
+
+.focus-weekly-card h4 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--tf-heading);
+}
+
+.focus-weekly-bars {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 10px;
+    align-items: end;
+    min-height: 175px;
+    padding-top: 8px;
+}
+
+.focus-weekly-bar-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.focus-weekly-bar-value {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--tf-text-secondary);
+    text-align: center;
+    white-space: nowrap;
+}
+
+.focus-weekly-bar-track {
+    width: 100%;
+    max-width: 34px;
+    height: 110px;
+    border-radius: 10px;
+    background: var(--tf-surface-muted);
+    border: 1px solid var(--tf-border);
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.focus-weekly-bar-fill {
+    width: 100%;
+    min-height: 4px;
+    border-radius: 8px 8px 0 0;
+    background: var(--tf-primary);
+    transition: height 0.25s ease;
+}
+
+.focus-weekly-bar-fill.is-empty {
+    min-height: 0;
+}
+
+.focus-weekly-bar-day {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--tf-muted);
+}
+
+.focus-weekly-legend {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-top: 12px;
+    border-top: 1px solid var(--tf-border);
+    font-size: 12.5px;
+    color: var(--tf-text-secondary);
+}
+
+.focus-weekly-task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.focus-weekly-task-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-width: 0;
+    padding: 11px 14px;
+    border-radius: var(--tf-radius-item);
+    background: var(--tf-surface);
+    border: 1px solid var(--tf-border);
+}
+
+.focus-weekly-task-name {
+    min-width: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--tf-heading);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.focus-weekly-task-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    font-size: 12.5px;
+    color: var(--tf-text-secondary);
+}
+
+.focus-weekly-task-duration {
+    font-weight: 700;
+    color: var(--tf-primary);
+}
+
+.focus-weekly-empty {
+    margin: 0;
+    padding: 20px 14px;
+    text-align: center;
+    border-radius: var(--tf-radius-item);
+    background: var(--tf-surface);
+    border: 1px dashed var(--tf-border);
+    font-size: 13px;
+    color: var(--tf-muted);
+}
+
+@media (max-width: 1024px) {
+    .focus-weekly-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .focus-weekly-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .focus-weekly-section {
+        padding: 18px;
+    }
+
+    .focus-weekly-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .focus-weekly-card {
+        padding: 16px;
+    }
+
+    .focus-weekly-bars {
+        gap: 6px;
+    }
+
+    .focus-weekly-bar-value {
+        font-size: 10px;
+    }
+}

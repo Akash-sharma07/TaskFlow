@@ -1,0 +1,125 @@
+.admin-user-activities-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 18px;
+}
+
+.admin-activities-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(160px, 1fr));
+    gap: 12px;
+}
+
+.admin-timeline-panel {
+    overflow: hidden;
+}
+
+.admin-timeline-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-timeline-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--tf-border);
+}
+
+.admin-timeline-item:last-child {
+    border-bottom: none;
+}
+
+.admin-timeline-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: var(--tf-accent-soft);
+    color: var(--tf-primary);
+    border: 1px solid var(--tf-border);
+}
+
+.admin-timeline-icon.cat-focus {
+    background: var(--tf-info-bg);
+    color: var(--tf-info-text);
+    border-color: var(--tf-info-border);
+}
+
+.admin-timeline-icon.cat-visits {
+    background: var(--tf-surface-subtle);
+    color: var(--tf-text-secondary);
+}
+
+.admin-timeline-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-timeline-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.admin-timeline-top strong {
+    font-size: 14px;
+    color: var(--tf-heading);
+}
+
+.admin-timeline-cat {
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    color: var(--tf-text-secondary);
+}
+
+.admin-timeline-cat.cat-tasks {
+    background: var(--tf-accent-soft);
+    color: var(--tf-primary);
+    border-color: var(--tf-border-strong);
+}
+
+.admin-timeline-cat.cat-focus {
+    background: var(--tf-info-bg);
+    color: var(--tf-info-text);
+    border-color: var(--tf-info-border);
+}
+
+.admin-timeline-body p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: var(--tf-muted);
+}
+
+.admin-timeline-time {
+    font-size: 12.5px;
+    color: var(--tf-text-secondary);
+    white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+    .admin-activities-filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-timeline-item {
+        flex-wrap: wrap;
+        align-items: flex-start;
+    }
+
+    .admin-timeline-time {
+        width: 100%;
+        padding-left: 50px;
+    }
+}

@@ -1,0 +1,256 @@
+.about-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-bottom: 12px;
+}
+
+/* Section 1 — Hero Introduction */
+.about-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 36px 34px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-top: 3px solid var(--tf-primary);
+}
+
+.about-brand-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    align-self: flex-start;
+    padding: 6px 12px 6px 8px;
+    border-radius: 999px;
+    background: var(--tf-accent-soft);
+    border: 1px solid var(--tf-border-strong);
+    color: var(--tf-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.about-brand-mark {
+    display: block;
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.about-hero-title {
+    margin: 4px 0 0;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+    line-height: 1.15;
+    color: var(--tf-heading);
+}
+
+.about-hero-tagline {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 650;
+    letter-spacing: -0.2px;
+    color: var(--tf-primary);
+}
+
+.about-hero-description {
+    margin: 2px 0 0;
+    max-width: 66ch;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--tf-text-secondary);
+}
+
+/* Shared Section Copy */
+.about-why,
+.about-philosophy {
+    padding: 28px 32px;
+}
+
+.about-section-heading {
+    margin: 0 0 10px;
+    font-size: 22px;
+    font-weight: 750;
+    letter-spacing: -0.35px;
+    line-height: 1.25;
+    color: var(--tf-heading);
+}
+
+.about-section-copy {
+    margin: 0;
+    max-width: 72ch;
+    font-size: 14.5px;
+    line-height: 1.68;
+    color: var(--tf-text-secondary);
+}
+
+/* Section 3 — Feature Cards */
+.about-features-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.about-section-header {
+    padding: 0 2px;
+}
+
+.about-features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.about-feature-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 22px;
+    background: var(--tf-surface);
+    border: 1px solid var(--tf-border);
+    border-radius: var(--tf-radius-card);
+    box-shadow: var(--tf-shadow-card);
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.about-feature-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--tf-border-strong);
+    box-shadow: var(--tf-shadow-card-hover);
+}
+
+.about-feature-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--tf-radius-icon);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: var(--tf-accent-soft);
+    color: var(--tf-primary);
+    border: 1px solid var(--tf-border);
+}
+
+.about-feature-icon.tone-primary {
+    background: var(--tf-accent-soft);
+    color: var(--tf-primary);
+    border-color: var(--tf-border-strong);
+}
+
+.about-feature-icon.tone-info {
+    background: var(--tf-info-bg);
+    color: var(--tf-info-text);
+    border-color: var(--tf-info-border);
+}
+
+.about-feature-icon.tone-warning {
+    background: var(--tf-warning-bg);
+    color: var(--tf-warning-text);
+    border-color: var(--tf-warning-border);
+}
+
+.about-feature-icon.tone-success {
+    background: var(--tf-success-bg);
+    color: var(--tf-success-text);
+    border-color: var(--tf-success-border);
+}
+
+.about-feature-icon.tone-neutral {
+    background: var(--tf-surface-subtle);
+    color: var(--tf-text-secondary);
+    border-color: var(--tf-border-strong);
+}
+
+.about-feature-title {
+    margin: 2px 0 0;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--tf-heading);
+    line-height: 1.3;
+}
+
+.about-feature-desc {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--tf-text-secondary);
+}
+
+/* Section 4 — Our Philosophy */
+.about-philosophy {
+    background: var(--tf-surface-soft);
+    border-color: var(--tf-border-strong);
+    border-left: 4px solid var(--tf-primary);
+}
+
+/* Section 5 — Closing Section */
+.about-closing {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+}
+
+.about-closing-heading {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 750;
+    letter-spacing: -0.4px;
+    color: var(--tf-heading);
+}
+
+.about-closing-copy {
+    margin: 0;
+    max-width: 56ch;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--tf-text-secondary);
+}
+
+.about-cta-button {
+    margin-top: 6px;
+    width: auto;
+    min-width: 180px;
+    padding: 12px 24px;
+}
+
+/* Responsive Design */
+@media (max-width: 960px) {
+    .about-features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .about-hero {
+        padding: 24px 20px;
+    }
+
+    .about-hero-title {
+        font-size: 27px;
+    }
+
+    .about-hero-tagline {
+        font-size: 16px;
+    }
+
+    .about-why,
+    .about-philosophy,
+    .about-closing {
+        padding: 22px 20px;
+    }
+
+    .about-features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-cta-button {
+        width: 100%;
+    }
+}

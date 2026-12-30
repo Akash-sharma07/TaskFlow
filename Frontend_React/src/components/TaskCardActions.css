@@ -1,0 +1,172 @@
+.task-card-actions-bar {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.task-icon-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-width: 32px;
+    height: 32px;
+    padding: 0 7px;
+    border-radius: 8px;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    color: var(--tf-text-secondary);
+    font-size: 11.5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.task-icon-btn:hover:not(:disabled) {
+    background: var(--tf-surface-muted);
+    border-color: var(--tf-border-strong);
+    color: var(--tf-heading);
+}
+
+.task-icon-btn:focus-visible {
+    outline: none;
+    border-color: var(--tf-primary);
+    box-shadow: var(--tf-focus-ring);
+}
+
+.task-icon-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.task-icon-btn.has-attachments {
+    color: var(--tf-primary);
+    border-color: var(--tf-border-strong);
+    background: var(--tf-accent-soft);
+}
+
+.task-icon-btn.is-edit:hover:not(:disabled) {
+    color: var(--tf-primary);
+    border-color: var(--tf-border-strong);
+    background: var(--tf-accent-soft);
+}
+
+.task-icon-btn.is-delete:hover:not(:disabled) {
+    color: var(--tf-danger-text);
+    border-color: var(--tf-danger-border);
+    background: var(--tf-danger-bg);
+}
+
+.task-icon-btn.is-menu-active {
+    background: var(--tf-accent-soft);
+    border-color: var(--tf-primary);
+    color: var(--tf-primary);
+}
+
+.task-attach-count {
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.task-more-menu-wrapper {
+    position: relative;
+    display: inline-flex;
+}
+
+@keyframes taskMenuFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.task-actions-dropdown {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    min-width: 176px;
+    max-width: calc(100vw - 24px);
+    padding: 6px;
+    border-radius: 12px;
+    border: 1px solid var(--tf-border-strong);
+    background: var(--tf-surface);
+    box-shadow: var(--tf-shadow-popover);
+    z-index: 60;
+    animation: taskMenuFadeIn 0.14s ease forwards;
+}
+
+.task-actions-menu-item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--tf-text);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.task-actions-menu-item:hover:not(:disabled) {
+    background: var(--tf-surface-muted);
+    color: var(--tf-heading);
+}
+
+.task-actions-menu-item:focus-visible {
+    outline: none;
+    background: var(--tf-surface-muted);
+    box-shadow: var(--tf-focus-ring);
+}
+
+.task-actions-menu-item:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.task-actions-menu-item.is-danger {
+    color: var(--tf-danger-text);
+}
+
+.task-actions-menu-item.is-danger:hover:not(:disabled) {
+    background: var(--tf-danger-bg);
+    color: var(--tf-danger-text);
+}
+
+.task-actions-divider {
+    height: 1px;
+    margin: 4px 6px;
+    background: var(--tf-border);
+}
+
+/* Keep cards with an open dropdown elevated above sibling cards */
+.todo-card:has(.task-actions-dropdown),
+.calendar-detail-card:has(.task-actions-dropdown) {
+    position: relative;
+    z-index: 30;
+}
+
+@media (max-width: 520px) {
+    .task-icon-btn {
+        min-width: 30px;
+        height: 30px;
+        padding: 0 6px;
+    }
+
+    .task-actions-dropdown {
+        right: 0;
+        min-width: 168px;
+    }
+}

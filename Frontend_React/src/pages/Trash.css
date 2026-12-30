@@ -1,0 +1,403 @@
+.trash-page {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.trash-header-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.trash-header-row h2 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 750;
+    letter-spacing: -0.4px;
+    color: var(--tf-heading);
+}
+
+.trash-header-subtitle {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--tf-muted);
+}
+
+.trash-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.trash-count-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: var(--tf-accent-soft);
+    border: 1px solid var(--tf-border-strong);
+    color: var(--tf-primary);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.trash-danger-btn {
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--tf-danger-border);
+    background: var(--tf-danger-bg);
+    color: var(--tf-danger-text);
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.18s ease, opacity 0.18s ease;
+}
+
+.trash-danger-btn:hover:not(:disabled) {
+    filter: brightness(0.95);
+}
+
+.trash-danger-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.trash-panel {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.trash-toolbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(160px, 0.75fr) minmax(170px, 0.75fr);
+    gap: 12px;
+    align-items: center;
+}
+
+.trash-search-input,
+.trash-select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--tf-control-border);
+    background: var(--tf-control-bg);
+    color: var(--tf-control-text);
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.trash-search-input::placeholder {
+    color: var(--tf-placeholder);
+}
+
+.trash-search-input:focus,
+.trash-select:focus {
+    outline: none;
+    border-color: var(--tf-primary);
+    box-shadow: var(--tf-focus-ring);
+}
+
+.trash-bulk-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 12px 16px;
+    border-radius: var(--tf-radius-item);
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+}
+
+.trash-bulk-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.trash-select-all-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--tf-heading);
+    cursor: pointer;
+}
+
+.trash-select-all-label input[type="checkbox"],
+.trash-item-checkbox {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--tf-primary);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.trash-selected-count {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--tf-primary);
+}
+
+.trash-bulk-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.trash-bulk-actions .primary-button,
+.trash-bulk-actions .cancel-button {
+    width: auto;
+    padding: 9px 14px;
+    font-size: 13px;
+}
+
+.trash-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.trash-item-card {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 18px;
+    border-radius: var(--tf-radius-card);
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.trash-item-card.is-selected {
+    border-color: var(--tf-primary);
+    background: var(--tf-surface-soft);
+}
+
+.trash-item-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 0;
+    flex: 1;
+}
+
+.trash-item-checkbox {
+    margin-top: 3px;
+}
+
+.trash-item-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    flex: 1;
+}
+
+.trash-item-title-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.trash-item-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--tf-heading);
+    word-break: break-word;
+}
+
+.trash-item-desc {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--tf-text-secondary);
+    word-break: break-word;
+}
+
+.trash-badges-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.trash-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 650;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface);
+    color: var(--tf-text-secondary);
+}
+
+.trash-badge.priority-high {
+    background: var(--tf-danger-bg);
+    border-color: var(--tf-danger-border);
+    color: var(--tf-danger-text);
+}
+
+.trash-badge.priority-medium {
+    background: var(--tf-warning-bg);
+    border-color: var(--tf-warning-border);
+    color: var(--tf-warning-text);
+}
+
+.trash-badge.priority-low {
+    background: var(--tf-info-bg);
+    border-color: var(--tf-info-border);
+    color: var(--tf-info-text);
+}
+
+.trash-badge.status-completed {
+    background: var(--tf-success-bg);
+    border-color: var(--tf-success-border);
+    color: var(--tf-success-text);
+}
+
+.trash-badge.status-pending {
+    background: var(--tf-surface-muted);
+    color: var(--tf-text-secondary);
+}
+
+.trash-badge.is-retention {
+    background: var(--tf-accent-soft);
+    border-color: var(--tf-border);
+    color: var(--tf-primary);
+}
+
+.trash-meta-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    font-size: 12.5px;
+    color: var(--tf-muted);
+}
+
+.trash-subtasks-preview {
+    font-size: 12.5px;
+    color: var(--tf-text-secondary);
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface);
+}
+
+.trash-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.trash-item-actions .primary-button {
+    width: auto;
+    padding: 9px 14px;
+    font-size: 13px;
+}
+
+.trash-item-actions .trash-danger-btn {
+    padding: 9px 13px;
+    font-size: 13px;
+}
+
+.trash-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding-top: 8px;
+    border-top: 1px solid var(--tf-border);
+    font-size: 13px;
+    color: var(--tf-text-secondary);
+}
+
+.trash-pagination-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.trash-pagination-buttons .cancel-button {
+    width: auto;
+    padding: 8px 14px;
+    font-size: 13px;
+}
+
+.trash-empty-panel {
+    padding: 40px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.trash-empty-panel h3 {
+    margin: 0;
+    font-size: 19px;
+    color: var(--tf-heading);
+}
+
+.trash-empty-panel p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--tf-muted);
+    max-width: 420px;
+}
+
+@media (max-width: 900px) {
+    .trash-toolbar {
+        grid-template-columns: 1fr;
+    }
+
+    .trash-item-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .trash-item-actions {
+        justify-content: flex-end;
+    }
+}
+
+@media (max-width: 600px) {
+    .trash-panel {
+        padding: 18px;
+    }
+
+    .trash-bulk-bar,
+    .trash-bulk-actions,
+    .trash-item-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .trash-bulk-actions .primary-button,
+    .trash-bulk-actions .cancel-button,
+    .trash-bulk-actions .trash-danger-btn,
+    .trash-item-actions .primary-button,
+    .trash-item-actions .trash-danger-btn {
+        width: 100%;
+    }
+}

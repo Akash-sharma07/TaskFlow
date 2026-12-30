@@ -1,0 +1,428 @@
+.admin-overview-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+
+.admin-overview-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.admin-overview-header h2 {
+    margin: 2px 0 6px;
+    font-size: 27px;
+    font-weight: 750;
+    letter-spacing: -0.4px;
+    color: var(--tf-heading);
+}
+
+.admin-overview-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.admin-overview-subbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.admin-admincount-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 13px;
+    border-radius: 999px;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface);
+    color: var(--tf-text-secondary);
+    font-size: 12.5px;
+}
+
+.admin-admincount-pill strong {
+    color: var(--tf-heading);
+}
+
+.admin-admincount-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--tf-primary);
+}
+
+.admin-quick-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* Activity Chart Panel */
+.admin-chart-panel {
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.admin-panel-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.admin-panel-head h3 {
+    margin: 0 0 4px;
+    font-size: 17px;
+    font-weight: 750;
+    color: var(--tf-heading);
+}
+
+.admin-chart-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.admin-chart-legend-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12.5px;
+    color: var(--tf-text-secondary);
+}
+
+.admin-chart-legend {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.admin-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.admin-legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+.admin-legend-dot.is-tasks,
+.admin-chart-seg.is-tasks {
+    background: var(--tf-primary, #5d53e8);
+}
+
+.admin-legend-dot.is-focus,
+.admin-chart-seg.is-focus {
+    background: #16a34a;
+}
+
+.admin-legend-dot.is-visits,
+.admin-chart-seg.is-visits {
+    background: #f59e0b;
+}
+
+.admin-chart-total strong {
+    color: var(--tf-heading);
+}
+
+.admin-chart-empty {
+    padding: 28px 16px;
+}
+
+.admin-activity-chart {
+    height: 220px;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 12px 6px 8px;
+    overflow-x: auto;
+}
+
+.admin-activity-chart.is-dense {
+    gap: 4px;
+}
+
+.admin-chart-col {
+    flex: 1;
+    min-width: 24px;
+    height: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    cursor: pointer;
+}
+
+.admin-activity-chart.is-dense .admin-chart-col {
+    min-width: 16px;
+}
+
+.admin-chart-col-value {
+    font-size: 11px;
+    font-weight: 650;
+    color: var(--tf-text-secondary);
+    min-height: 16px;
+    margin-bottom: 4px;
+}
+
+.admin-activity-chart.is-dense .admin-chart-col-value {
+    font-size: 10px;
+}
+
+.admin-chart-track {
+    width: 100%;
+    max-width: 38px;
+    height: 150px;
+    border-radius: 7px;
+    background: var(--tf-surface-subtle);
+    border: 1px solid transparent;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.admin-chart-col.is-selected .admin-chart-track,
+.admin-chart-col:hover .admin-chart-track {
+    border-color: var(--tf-primary);
+}
+
+.admin-chart-bar-stack {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: height 0.25s ease;
+}
+
+.admin-chart-seg {
+    width: 100%;
+    display: block;
+}
+
+.admin-chart-col-label {
+    margin-top: 7px;
+    font-size: 11px;
+    color: var(--tf-muted);
+    white-space: nowrap;
+}
+
+.admin-chart-col.is-selected .admin-chart-col-label {
+    color: var(--tf-primary);
+    font-weight: 700;
+}
+
+.admin-activity-chart.is-dense .admin-chart-col-label {
+    font-size: 9.5px;
+}
+
+.admin-chart-inspector {
+    padding: 12px 14px;
+    border-radius: var(--tf-radius-item);
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.admin-chart-inspector-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--tf-text-secondary);
+}
+
+.admin-chart-inspector-head strong {
+    color: var(--tf-heading);
+}
+
+.admin-chart-inspector-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    font-size: 12px;
+    color: var(--tf-text-secondary);
+}
+
+.admin-event-chip strong {
+    color: var(--tf-heading);
+}
+
+/* Split Panels */
+.admin-overview-split-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.admin-overview-split-grid.is-single {
+    grid-template-columns: 1fr;
+}
+
+.admin-overview-card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-overview-card .admin-panel-head {
+    padding: 18px 20px 14px;
+    border-bottom: 1px solid var(--tf-border);
+}
+
+.admin-overview-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-overview-list li {
+    border-bottom: 1px solid var(--tf-border);
+}
+
+.admin-overview-list li:last-child {
+    border-bottom: none;
+}
+
+.admin-overview-list-btn,
+.admin-audit-row-static {
+    width: 100%;
+    padding: 13px 20px;
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+.admin-overview-list-btn {
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.admin-overview-list-btn:hover {
+    background: var(--tf-surface-muted);
+}
+
+.admin-overview-item-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.admin-overview-item-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.admin-overview-item-title strong {
+    font-size: 13.5px;
+    min-width: 0;
+    color: var(--tf-heading);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    overflow-wrap: anywhere;
+}
+
+.admin-overview-item-meta {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.admin-overview-item-sub {
+    font-size: 12.5px;
+    color: var(--tf-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.admin-overview-item-date {
+    font-size: 12px;
+    color: var(--tf-text-secondary);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.admin-act-badge,
+.admin-audit-action-pill {
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    color: var(--tf-text-secondary);
+    white-space: nowrap;
+}
+
+.admin-act-badge.cat-tasks {
+    background: var(--tf-accent-soft);
+    color: var(--tf-primary);
+    border-color: var(--tf-border-strong);
+}
+
+.admin-act-badge.cat-focus {
+    background: var(--tf-success-bg);
+    color: var(--tf-success-text);
+    border-color: var(--tf-success-border);
+}
+
+.admin-act-badge.cat-visits {
+    background: var(--tf-warning-bg);
+    color: var(--tf-warning-text);
+    border-color: var(--tf-warning-border);
+}
+
+@media (max-width: 980px) {
+    .admin-overview-split-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-overview-list-btn,
+    .admin-audit-row-static {
+        padding: 12px 14px;
+        flex-wrap: wrap;
+    }
+
+    .admin-overview-item-date {
+        width: 100%;
+    }
+}

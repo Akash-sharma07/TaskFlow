@@ -1,0 +1,165 @@
+.admin-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 16px;
+}
+
+.admin-filter-grid {
+    display: grid;
+    grid-template-columns: minmax(220px, 1.8fr) repeat(4, minmax(130px, 1fr));
+    gap: 12px;
+}
+
+.admin-cell-subject {
+    max-width: 260px;
+}
+
+.admin-cell-subject strong {
+    display: block;
+    color: var(--tf-heading);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.admin-notes-chip {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: var(--tf-accent-soft);
+    color: var(--tf-primary);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.admin-feedback-modal {
+    width: min(680px, 100%);
+}
+
+.admin-status-control-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.admin-status-control-row label {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--tf-heading);
+}
+
+.admin-status-control-row select {
+    padding: 8px 12px;
+    border-radius: 9px;
+    border: 1px solid var(--tf-control-border);
+    background: var(--tf-control-bg);
+    color: var(--tf-control-text);
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.admin-notes-section {
+    padding-top: 16px;
+    border-top: 1px solid var(--tf-border);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-notes-section h4 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--tf-heading);
+}
+
+.admin-notes-hint,
+.admin-notes-empty {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--tf-muted);
+}
+
+.admin-note-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-note-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border-radius: 9px;
+    border: 1px solid var(--tf-control-border);
+    background: var(--tf-control-bg);
+    color: var(--tf-control-text);
+    font-family: inherit;
+    font-size: 13.5px;
+    resize: vertical;
+}
+
+.admin-note-submit {
+    align-self: flex-start;
+    width: auto;
+    padding: 9px 18px;
+}
+
+.admin-notes-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-note-item {
+    padding: 12px 14px;
+    border-radius: var(--tf-radius-item);
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+}
+
+.admin-note-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    margin-bottom: 6px;
+    font-size: 12px;
+    color: var(--tf-muted);
+}
+
+.admin-note-meta strong {
+    color: var(--tf-heading);
+}
+
+.admin-note-item p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--tf-text);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 1040px) {
+    .admin-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-filter-search {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-filter-grid {
+        grid-template-columns: 1fr;
+    }
+}

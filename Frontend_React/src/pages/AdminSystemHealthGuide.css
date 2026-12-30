@@ -1,0 +1,136 @@
+.admin-health-guide-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 24px;
+}
+
+.admin-guide-toc {
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-guide-toc-label {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--tf-muted);
+}
+
+.admin-guide-toc-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.admin-guide-toc-btn {
+    padding: 7px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    color: var(--tf-heading);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.admin-guide-toc-btn:hover,
+.admin-guide-toc-btn.is-highlighted {
+    border-color: var(--tf-primary);
+    background: var(--tf-accent-soft);
+    color: var(--tf-primary);
+}
+
+.admin-guide-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.admin-guide-card {
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    scroll-margin-top: 24px;
+}
+
+.admin-guide-card.is-target {
+    border-color: var(--tf-primary);
+}
+
+.admin-guide-card h3 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 750;
+    color: var(--tf-heading);
+}
+
+.admin-guide-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.admin-guide-block h4,
+.admin-guide-statuses h4 {
+    margin: 0 0 6px;
+    font-size: 12.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--tf-primary);
+}
+
+.admin-guide-block p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--tf-text);
+}
+
+.admin-guide-statuses {
+    padding: 14px 16px;
+    border-radius: var(--tf-radius-item);
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+}
+
+.admin-guide-statuses ul {
+    margin: 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--tf-text);
+}
+
+.admin-guide-action-box {
+    padding: 13px 16px;
+    border-radius: var(--tf-radius-item);
+    border: 1px solid var(--tf-info-border);
+    background: var(--tf-info-bg);
+    color: var(--tf-info-text);
+    font-size: 13.5px;
+    line-height: 1.55;
+}
+
+.admin-guide-action-box p {
+    margin: 4px 0 0;
+}
+
+@media (max-width: 780px) {
+    .admin-guide-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-guide-card {
+        padding: 18px 16px;
+    }
+}

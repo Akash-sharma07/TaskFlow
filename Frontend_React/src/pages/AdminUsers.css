@@ -1,0 +1,36 @@
+.admin-users-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 16px;
+}
+
+.admin-users-filter-grid {
+    display: grid;
+    grid-template-columns: minmax(240px, 2fr) repeat(2, minmax(150px, 1fr));
+    gap: 12px;
+}
+
+.admin-user-cell {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 170px;
+}
+
+.admin-user-cell-copy {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.admin-user-cell-copy strong {
+    color: var(--tf-heading);
+}
+
+@media (max-width: 900px) {
+    .admin-users-filter-grid {
+        grid-template-columns: 1fr;
+    }
+}

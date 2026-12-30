@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="application-name" content="TaskFlow" />
+    <meta name="description" content="Personal productivity and task management application." />
+    <meta name="theme-color" content="#4a3df6" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=taskflow-2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=taskflow-2" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=taskflow-2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=taskflow-2" />
+    <link rel="manifest" href="/site.webmanifest?v=taskflow-2" />
+    <title>TaskFlow</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("taskflow-theme");
+          var pref = saved === "light" || saved === "dark" || saved === "system" ? saved : "light";
+          var resolved = pref === "system"
+            ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+            : pref;
+          document.documentElement.setAttribute("data-theme", resolved);
+          document.documentElement.style.colorScheme = resolved;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

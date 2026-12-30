@@ -1,0 +1,567 @@
+.admin-health-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 24px;
+}
+
+.admin-inline-guide-link {
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--tf-primary);
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.admin-health-controls,
+.admin-health-inline-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.admin-autorefresh-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--tf-text-secondary);
+    cursor: pointer;
+}
+
+.admin-health-meta-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 10px 16px;
+    border-radius: var(--tf-radius-item);
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface);
+    font-size: 12.5px;
+    color: var(--tf-text-secondary);
+}
+
+.admin-health-meta-strip strong {
+    color: var(--tf-heading);
+}
+
+.admin-health-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.admin-card-title-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.admin-info-icon-btn {
+    width: 19px;
+    height: 19px;
+    border-radius: 999px;
+    border: 1px solid var(--tf-border-strong);
+    background: var(--tf-surface-subtle);
+    color: var(--tf-text-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.admin-info-icon-btn:hover {
+    border-color: var(--tf-primary);
+    color: var(--tf-primary);
+    background: var(--tf-accent-soft);
+}
+
+.admin-health-section {
+    overflow: hidden;
+}
+
+.admin-health-section-head {
+    padding: 18px 20px 14px;
+    border-bottom: 1px solid var(--tf-border);
+}
+
+.admin-health-head-flex {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.admin-health-section-head h3 {
+    margin: 0 0 4px;
+    font-size: 17px;
+    font-weight: 750;
+    color: var(--tf-heading);
+}
+
+.admin-know-more-btn {
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    color: var(--tf-primary);
+    font-size: 11.5px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.admin-know-more-btn:hover {
+    border-color: var(--tf-primary);
+    background: var(--tf-accent-soft);
+}
+
+.admin-service-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-service-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--tf-border);
+}
+
+.admin-service-row:last-child {
+    border-bottom: none;
+}
+
+.admin-service-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-service-title-row {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-bottom: 5px;
+}
+
+.admin-service-title-row strong {
+    font-size: 14.5px;
+    color: var(--tf-heading);
+}
+
+.admin-service-main p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--tf-text-secondary);
+}
+
+.admin-service-main .admin-service-impact,
+.admin-service-main .admin-service-action-note {
+    margin-top: 4px;
+    font-size: 12.5px;
+    color: var(--tf-muted);
+}
+
+.admin-service-metrics {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+    text-align: right;
+    flex-shrink: 0;
+}
+
+.admin-service-metrics strong {
+    font-size: 13px;
+    color: var(--tf-heading);
+}
+
+.admin-service-metrics span {
+    font-size: 12px;
+    color: var(--tf-muted);
+}
+
+.admin-health-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    border: 1px solid var(--tf-border);
+    white-space: nowrap;
+}
+
+.admin-health-badge.status-healthy {
+    background: var(--tf-success-bg);
+    color: var(--tf-success-text);
+    border-color: var(--tf-success-border);
+}
+
+.admin-health-badge.status-warning {
+    background: var(--tf-warning-bg);
+    color: var(--tf-warning-text);
+    border-color: var(--tf-warning-border);
+}
+
+.admin-health-badge.status-critical {
+    background: var(--tf-danger-bg);
+    color: var(--tf-danger-text);
+    border-color: var(--tf-danger-border);
+}
+
+.admin-health-badge.status-unknown,
+.admin-health-badge.status-not_applicable {
+    background: var(--tf-info-bg);
+    color: var(--tf-info-text);
+    border-color: var(--tf-info-border);
+}
+
+.admin-health-badge.status-not_monitored {
+    background: var(--tf-surface-subtle);
+    color: var(--tf-muted);
+    border-color: var(--tf-border);
+}
+
+.admin-health-chip,
+.admin-occurrence-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 650;
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    color: var(--tf-text-secondary);
+}
+
+.admin-occurrence-pill {
+    background: var(--tf-danger-bg);
+    color: var(--tf-danger-text);
+    border-color: var(--tf-danger-border);
+}
+
+.admin-storage-bar-wrap {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-width: 340px;
+}
+
+.admin-storage-bar-wrap span {
+    font-size: 12px;
+    color: var(--tf-muted);
+}
+
+.admin-storage-bar-track {
+    height: 7px;
+    border-radius: 999px;
+    background: var(--tf-surface-subtle);
+    overflow: hidden;
+}
+
+.admin-storage-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--tf-primary);
+}
+
+.admin-storage-bar-fill.status-healthy {
+    background: #16a34a;
+}
+
+.admin-storage-bar-fill.status-warning {
+    background: #d97706;
+}
+
+.admin-storage-bar-fill.status-critical {
+    background: #dc2626;
+}
+
+.admin-health-cmd-status {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.admin-health-cmd-status small {
+    font-size: 11.5px;
+    color: var(--tf-muted);
+}
+
+/* Application Modules Grid */
+.admin-modules-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    padding: 18px 20px;
+}
+
+.admin-module-card {
+    padding: 16px;
+    border-radius: var(--tf-radius-item);
+    border: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-module-card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.admin-module-card-head h4 {
+    margin: 0 0 3px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--tf-heading);
+}
+
+.admin-module-desc,
+.admin-module-diagnostic {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--tf-text-secondary);
+}
+
+.admin-module-stats-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--tf-muted);
+}
+
+.admin-module-stats-row strong {
+    color: var(--tf-heading);
+}
+
+.admin-module-error-note {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--tf-danger-border);
+    background: var(--tf-danger-bg);
+    color: var(--tf-danger-text);
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.admin-module-guidance {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--tf-muted);
+}
+
+.admin-module-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 4px;
+}
+
+/* Error Insights */
+.admin-error-summary-strip {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--tf-border);
+    background: var(--tf-surface-subtle);
+}
+
+.admin-error-stat-box {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.admin-error-stat-box span {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--tf-muted);
+}
+
+.admin-error-stat-box strong {
+    font-size: 16px;
+    font-weight: 750;
+    color: var(--tf-heading);
+    overflow-wrap: anywhere;
+}
+
+.admin-failed-jobs-subbox {
+    border-top: 1px solid var(--tf-border);
+    padding-top: 14px;
+}
+
+.admin-failed-jobs-subbox h4 {
+    margin: 0 20px 6px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--tf-heading);
+}
+
+.admin-failure-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-failure-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--tf-border);
+}
+
+.admin-failure-item:last-child {
+    border-bottom: none;
+}
+
+.admin-failure-copy {
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-failure-title-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.admin-failure-title-row strong {
+    font-size: 13.5px;
+    color: var(--tf-heading);
+}
+
+.admin-failure-copy p {
+    margin: 4px 0;
+    font-size: 12.5px;
+    color: var(--tf-text-secondary);
+    word-break: break-word;
+}
+
+.admin-failure-copy small {
+    font-size: 11.5px;
+    color: var(--tf-muted);
+}
+
+/* Guide Banner & Super Admin Tech Panel */
+.admin-guide-banner {
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.admin-guide-banner h3 {
+    margin: 0 0 4px;
+    font-size: 16.5px;
+    font-weight: 750;
+    color: var(--tf-heading);
+}
+
+.admin-guide-cta-btn {
+    width: auto;
+    padding: 10px 18px;
+}
+
+.admin-tech-panel {
+    overflow: hidden;
+    border-left: 4px solid var(--tf-primary);
+}
+
+.admin-tech-body {
+    padding: 16px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.admin-tech-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.admin-tech-grid span {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--tf-muted);
+    margin-bottom: 3px;
+}
+
+.admin-tech-grid strong {
+    font-size: 13px;
+    color: var(--tf-heading);
+}
+
+@media (max-width: 980px) {
+    .admin-health-cards-grid,
+    .admin-tech-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-modules-grid,
+    .admin-error-summary-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .admin-health-cards-grid,
+    .admin-modules-grid,
+    .admin-error-summary-strip,
+    .admin-tech-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-service-row {
+        flex-direction: column;
+    }
+
+    .admin-service-metrics {
+        align-items: flex-start;
+        text-align: left;
+    }
+}
